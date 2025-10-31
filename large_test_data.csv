@@ -1,0 +1,1201 @@
+Department,Age,Experience_Years,Gender,Education_Level,Performance_Rating,Salary,Left_Company
+Support,48.0,16.3,Female,High School,3.0,91256.0,No
+Sales,32.0,10.8,Other,,2.0,75031.0,No
+HR,31.0,6.3,Female,High School,,68772.0,No
+Engineering,38.0,10.3,,Bachelor's,3.0,110341.0,No
+Support,41.0,15.7,Other,High School,3.0,96279.0,No
+Finance,27.0,2.4,Male,High School,5.0,62100.0,No
+Finance,41.0,9.6,Female,PhD,,71278.0,No
+Support,34.0,6.8,,Bachelor's,3.0,65089.0,Yes
+Sales,33.0,6.7,,PhD,2.0,57080.0,Yes
+Engineering,35.0,7.2,,Master's,4.0,75676.0,No
+Engineering,34.0,5.7,Other,Bachelor's,5.0,71974.0,Yes
+Sales,42.0,16.5,Male,Master's,2.0,86574.0,No
+Engineering,24.0,1.3,Female,,2.0,71129.0,No
+HR,31.0,6.6,Female,Bachelor's,3.0,59191.0,No
+Engineering,44.0,13.4,Male,High School,4.0,111075.0,No
+Support,31.0,1.4,Female,Master's,4.0,60498.0,No
+Marketing,33.0,3.1,Female,Bachelor's,1.0,43536.0,No
+Sales,43.0,10.8,,High School,3.0,85867.0,No
+HR,37.0,10.2,Other,,,82893.0,Yes
+Sales,,14.6,Other,High School,2.0,69419.0,No
+HR,40.0,,Other,High School,,97374.0,No
+Engineering,38.0,,Male,High School,2.0,119348.0,No
+Marketing,30.0,7.0,Other,,4.0,82108.0,No
+HR,39.0,15.0,,Bachelor's,3.0,79874.0,Yes
+Engineering,39.0,12.4,Other,Master's,4.0,109086.0,No
+Sales,35.0,12.8,Other,Master's,2.0,87685.0,No
+Finance,34.0,6.7,,,1.0,51298.0,No
+Sales,42.0,7.5,Male,High School,5.0,,No
+Engineering,,2.1,,High School,2.0,91617.0,No
+HR,28.0,2.6,Female,Bachelor's,3.0,64096.0,No
+Sales,46.0,14.3,Other,,4.0,82910.0,No
+HR,29.0,4.6,Female,High School,1.0,66767.0,No
+HR,50.0,15.2,Female,,4.0,94199.0,No
+Finance,27.0,,Other,,,47679.0,No
+Finance,41.0,13.3,Female,PhD,1.0,84937.0,No
+Sales,42.0,17.6,Male,Bachelor's,4.0,85584.0,No
+Engineering,32.0,5.4,Male,,4.0,83674.0,No
+Finance,31.0,4.4,Female,Bachelor's,1.0,61467.0,No
+Marketing,36.0,4.2,Other,PhD,5.0,64107.0,No
+HR,40.0,,Other,,5.0,82149.0,No
+Finance,41.0,14.4,Female,High School,4.0,86253.0,No
+Sales,38.0,5.3,Other,PhD,3.0,59328.0,Yes
+Sales,40.0,7.2,Female,PhD,1.0,60991.0,No
+Sales,34.0,3.0,Other,Master's,5.0,40000.0,No
+Sales,46.0,,Male,High School,4.0,76297.0,No
+Marketing,25.0,3.8,Male,Bachelor's,3.0,66438.0,No
+Marketing,33.0,6.9,Female,High School,4.0,70051.0,Yes
+Finance,28.0,5.8,Male,Master's,3.0,68616.0,No
+Sales,45.0,18.4,Other,Bachelor's,5.0,85139.0,No
+Sales,44.0,16.8,Female,Master's,2.0,87834.0,No
+Support,31.0,4.5,Male,PhD,1.0,66655.0,Yes
+HR,29.0,4.8,Other,Master's,3.0,72001.0,No
+Finance,44.0,17.2,Female,PhD,5.0,98886.0,No
+HR,35.0,12.8,,Master's,1.0,90847.0,No
+Engineering,36.0,3.8,,PhD,2.0,69157.0,No
+Support,38.0,6.5,Female,Master's,5.0,60267.0,No
+Support,33.0,11.1,Other,,2.0,80489.0,No
+Support,34.0,3.1,Other,High School,5.0,66701.0,No
+Support,33.0,,Female,Bachelor's,2.0,77870.0,No
+Marketing,35.0,7.9,Male,,1.0,74518.0,No
+Marketing,35.0,7.0,Female,Bachelor's,2.0,67564.0,No
+Marketing,34.0,2.8,Male,Master's,1.0,54791.0,Yes
+Sales,48.0,19.0,Other,High School,1.0,81546.0,No
+Marketing,29.0,7.3,,Master's,,78587.0,No
+HR,32.0,2.2,Female,,5.0,64922.0,No
+Finance,42.0,14.7,,Bachelor's,4.0,82563.0,No
+HR,26.0,1.2,Male,High School,4.0,47630.0,Yes
+HR,31.0,,Male,Bachelor's,,44112.0,No
+Finance,,16.1,,Bachelor's,,77722.0,No
+Engineering,33.0,2.0,Other,High School,4.0,56715.0,No
+HR,,13.8,Other,PhD,1.0,97302.0,No
+Marketing,40.0,7.8,,PhD,1.0,70964.0,No
+Marketing,45.0,8.1,Male,PhD,4.0,88948.0,No
+Support,41.0,13.6,Other,High School,4.0,89108.0,No
+Sales,37.0,12.1,,High School,1.0,73585.0,No
+Sales,,6.8,Female,Master's,3.0,48592.0,No
+Engineering,46.0,11.8,Female,Master's,1.0,125928.0,Yes
+Engineering,40.0,10.0,Female,Master's,3.0,102204.0,No
+HR,32.0,6.2,Male,PhD,3.0,75627.0,No
+Support,31.0,3.5,,PhD,2.0,59106.0,No
+HR,37.0,9.8,Female,PhD,3.0,72983.0,No
+Support,45.0,13.2,,,2.0,98245.0,No
+HR,36.0,9.8,Male,PhD,4.0,81742.0,No
+HR,39.0,12.1,,High School,3.0,77658.0,No
+Marketing,32.0,,Other,Master's,2.0,50018.0,No
+Sales,,6.4,,,,69223.0,No
+HR,29.0,3.1,Female,Master's,3.0,52704.0,No
+Marketing,,3.6,Other,,1.0,67286.0,Yes
+Finance,33.0,9.6,Male,PhD,2.0,79467.0,No
+Finance,38.0,8.6,Male,,3.0,65577.0,No
+Finance,37.0,14.5,Other,Master's,4.0,85287.0,No
+Sales,28.0,3.3,Male,Bachelor's,5.0,61217.0,No
+HR,30.0,8.3,Female,PhD,2.0,75667.0,Yes
+Engineering,36.0,3.9,,High School,,68823.0,No
+Sales,42.0,18.0,,High School,2.0,80291.0,Yes
+Engineering,30.0,3.9,,High School,,73869.0,No
+Marketing,29.0,,,PhD,1.0,57226.0,No
+Engineering,42.0,9.7,Male,,,100529.0,No
+Finance,43.0,,Other,High School,5.0,92852.0,Yes
+Marketing,31.0,2.0,,High School,4.0,73275.0,Yes
+HR,38.0,9.1,,,1.0,85490.0,No
+HR,48.0,16.4,Male,Bachelor's,1.0,100079.0,No
+Support,48.0,16.8,Female,,5.0,101279.0,No
+Finance,34.0,11.9,Other,,1.0,73519.0,Yes
+Marketing,40.0,,Male,,,83374.0,No
+HR,34.0,10.4,,PhD,4.0,74161.0,No
+HR,34.0,3.7,Female,Bachelor's,2.0,50152.0,No
+Support,45.0,15.3,,High School,2.0,79219.0,Yes
+Marketing,45.0,6.9,Other,,4.0,89808.0,No
+Support,38.0,11.9,,High School,5.0,87889.0,No
+Sales,49.0,18.9,Other,Master's,2.0,90016.0,No
+Finance,39.0,11.3,Female,Bachelor's,5.0,82759.0,No
+Support,35.0,7.0,Female,,5.0,76709.0,No
+Finance,30.0,10.0,Female,,1.0,77376.0,No
+Marketing,21.0,,Female,Master's,4.0,60303.0,No
+Support,,,Other,Master's,5.0,66303.0,Yes
+Support,47.0,,Other,Master's,2.0,85071.0,No
+Engineering,35.0,2.2,Other,PhD,1.0,71629.0,No
+HR,35.0,,Male,PhD,5.0,61459.0,No
+Marketing,31.0,4.3,Other,Bachelor's,1.0,68165.0,No
+Sales,41.0,19.5,Male,Bachelor's,5.0,83635.0,No
+Marketing,28.0,4.9,Other,Master's,4.0,77182.0,No
+Engineering,34.0,1.7,Male,,3.0,67144.0,Yes
+Finance,37.0,10.3,Male,Master's,2.0,79625.0,No
+Engineering,43.0,10.9,Male,Bachelor's,3.0,113517.0,No
+Sales,43.0,19.5,Female,Master's,,94347.0,Yes
+Finance,35.0,,Other,Bachelor's,5.0,94337.0,No
+Sales,36.0,8.4,Other,PhD,2.0,82842.0,No
+HR,31.0,10.8,Other,PhD,3.0,85263.0,No
+HR,38.0,12.6,Other,,3.0,88480.0,No
+Finance,28.0,2.1,Male,,4.0,57245.0,No
+Support,40.0,15.4,Other,Master's,2.0,92921.0,No
+Marketing,34.0,3.4,Male,,1.0,67850.0,No
+Marketing,36.0,4.7,Other,Master's,2.0,57489.0,Yes
+HR,32.0,5.3,Male,High School,4.0,62070.0,No
+Engineering,,4.8,Female,Bachelor's,2.0,86496.0,No
+Sales,45.0,19.3,Female,PhD,4.0,93364.0,No
+Marketing,28.0,,Other,Bachelor's,1.0,72433.0,No
+Engineering,,12.1,Other,,4.0,112903.0,No
+Engineering,,13.8,Female,Master's,3.0,120693.0,No
+HR,40.0,,,High School,1.0,82335.0,No
+Support,24.0,1.1,,PhD,1.0,46177.0,No
+Marketing,,2.7,Male,High School,4.0,66136.0,No
+Sales,,5.3,Other,Bachelor's,2.0,63532.0,No
+Engineering,36.0,4.4,Female,PhD,1.0,65510.0,Yes
+Marketing,37.0,2.5,Male,Master's,5.0,60037.0,No
+Finance,24.0,3.5,Female,,,58371.0,No
+Engineering,43.0,10.6,,Master's,4.0,102381.0,No
+Engineering,46.0,,Female,PhD,5.0,109318.0,No
+Marketing,24.0,2.9,Male,PhD,5.0,62603.0,No
+Marketing,36.0,3.9,,,,70334.0,No
+Sales,44.0,10.4,,,1.0,59990.0,No
+Sales,44.0,19.4,Male,,4.0,79527.0,No
+Support,37.0,8.6,Female,High School,1.0,76794.0,No
+Marketing,30.0,9.1,Female,Master's,5.0,74289.0,No
+Engineering,38.0,14.7,Other,,3.0,127902.0,No
+Marketing,38.0,8.7,Male,Bachelor's,1.0,82739.0,No
+HR,48.0,16.1,,,,88836.0,No
+HR,38.0,12.0,Other,Master's,,78554.0,No
+Engineering,,6.9,Male,,4.0,101324.0,No
+Engineering,38.0,10.4,Female,Master's,1.0,98992.0,No
+HR,50.0,16.0,,High School,,93762.0,No
+Finance,47.0,14.9,Female,,4.0,89340.0,Yes
+HR,45.0,,,Bachelor's,5.0,87565.0,No
+Sales,,10.1,Female,PhD,2.0,,No
+Marketing,35.0,9.5,Male,High School,3.0,79702.0,No
+Marketing,23.0,3.0,Male,PhD,5.0,73902.0,No
+HR,34.0,,Male,Bachelor's,4.0,81393.0,No
+Support,40.0,8.8,Female,Bachelor's,4.0,,No
+HR,33.0,14.6,Female,PhD,4.0,88190.0,No
+Engineering,24.0,2.8,Male,PhD,,62049.0,No
+Support,30.0,1.8,Male,,4.0,58801.0,Yes
+Sales,40.0,11.7,Other,Bachelor's,3.0,66587.0,No
+Engineering,35.0,13.5,Female,Master's,5.0,116599.0,Yes
+Sales,40.0,10.5,,,5.0,74497.0,No
+Marketing,37.0,7.9,Male,High School,3.0,67739.0,No
+Finance,47.0,16.7,,High School,,95312.0,No
+Support,41.0,16.3,,Master's,2.0,92208.0,Yes
+Finance,47.0,17.8,,High School,1.0,91615.0,No
+Engineering,35.0,8.2,,Master's,3.0,89787.0,No
+Finance,46.0,12.6,Other,,,61644.0,No
+Support,33.0,4.6,,High School,5.0,65621.0,No
+Finance,25.0,1.7,Female,PhD,3.0,50825.0,Yes
+Engineering,34.0,4.9,,Master's,,68913.0,No
+HR,37.0,11.8,,,4.0,73550.0,No
+HR,31.0,,,Master's,,68354.0,No
+HR,40.0,15.4,Male,High School,1.0,79926.0,Yes
+Engineering,46.0,12.3,Other,PhD,,112977.0,No
+Finance,42.0,7.2,Female,PhD,,64748.0,No
+Engineering,37.0,13.8,Other,PhD,2.0,111646.0,No
+Engineering,37.0,11.2,Other,Master's,2.0,106151.0,Yes
+Engineering,37.0,10.6,Male,,3.0,91138.0,No
+Engineering,38.0,12.0,,,1.0,119773.0,No
+Engineering,35.0,12.7,Other,High School,1.0,114793.0,No
+HR,34.0,10.1,Other,PhD,,78011.0,No
+Finance,45.0,17.5,,Master's,1.0,98116.0,No
+Marketing,36.0,1.5,Female,Master's,4.0,71234.0,No
+Sales,23.0,2.0,,PhD,2.0,63480.0,No
+Marketing,30.0,2.2,,Master's,4.0,66059.0,No
+Engineering,38.0,3.7,,Bachelor's,,68580.0,No
+Support,35.0,3.0,,,1.0,64797.0,No
+Marketing,35.0,9.3,,High School,3.0,92687.0,No
+Engineering,30.0,5.8,Other,High School,3.0,75505.0,No
+Engineering,33.0,4.8,Female,,4.0,73142.0,No
+Engineering,28.0,6.5,Other,,4.0,70062.0,No
+Sales,49.0,15.6,Female,,1.0,73785.0,No
+Engineering,41.0,13.6,Female,Bachelor's,5.0,102068.0,No
+Engineering,44.0,9.2,Male,Master's,5.0,96199.0,No
+HR,39.0,12.4,Male,Bachelor's,1.0,72614.0,No
+Support,46.0,14.7,Other,Bachelor's,1.0,99009.0,Yes
+Marketing,39.0,9.0,Female,High School,,82975.0,No
+Support,33.0,1.3,Female,High School,2.0,57996.0,Yes
+Finance,41.0,8.8,Other,Bachelor's,5.0,76622.0,No
+Engineering,25.0,2.3,Female,High School,,,No
+Finance,34.0,4.0,Male,PhD,1.0,65554.0,No
+Marketing,41.0,8.2,Male,High School,2.0,82425.0,No
+Finance,33.0,7.2,Other,Master's,3.0,69067.0,No
+Finance,22.0,1.1,Other,High School,,50770.0,No
+Sales,35.0,5.6,,,1.0,47575.0,No
+Engineering,35.0,1.7,,High School,5.0,52722.0,No
+Sales,36.0,13.9,Female,,2.0,68205.0,No
+Engineering,32.0,,Other,PhD,4.0,115817.0,No
+HR,33.0,2.3,Other,Master's,3.0,59178.0,No
+Finance,36.0,3.6,Other,Master's,5.0,51126.0,No
+Sales,44.0,18.8,Female,PhD,1.0,92005.0,No
+Finance,45.0,15.3,Female,PhD,2.0,92965.0,No
+Support,37.0,13.9,Other,,4.0,80875.0,No
+Engineering,26.0,2.8,Female,Master's,,69949.0,No
+Marketing,36.0,2.5,,PhD,,69404.0,No
+Sales,32.0,,,Master's,3.0,72687.0,No
+Finance,33.0,9.5,,PhD,2.0,,No
+HR,34.0,11.3,,Master's,,87002.0,No
+HR,27.0,2.7,Female,Bachelor's,1.0,66030.0,No
+Sales,36.0,1.8,Male,Master's,,42927.0,No
+Engineering,33.0,11.3,Male,,3.0,105226.0,No
+Marketing,34.0,,,,,68353.0,No
+Marketing,31.0,2.2,Male,Bachelor's,4.0,56534.0,No
+Engineering,46.0,6.2,,Master's,1.0,88307.0,No
+Sales,38.0,2.6,Other,PhD,,49052.0,No
+Marketing,26.0,4.1,,PhD,,60542.0,No
+HR,29.0,4.9,,PhD,2.0,68958.0,No
+Finance,36.0,8.4,Male,Master's,5.0,78550.0,No
+HR,36.0,7.3,Other,Bachelor's,5.0,66132.0,Yes
+HR,41.0,15.1,Male,Bachelor's,3.0,92751.0,No
+Finance,,10.5,Other,Master's,4.0,82906.0,No
+HR,25.0,3.6,Male,Bachelor's,,63360.0,No
+Engineering,38.0,9.7,Male,High School,,98501.0,No
+Finance,40.0,10.4,Other,,3.0,71721.0,Yes
+Marketing,35.0,,Other,PhD,,83100.0,No
+Support,31.0,2.8,Other,Master's,,59938.0,No
+Support,40.0,9.2,Male,High School,,68777.0,No
+Support,34.0,8.2,,High School,3.0,73562.0,No
+Finance,26.0,4.9,Male,High School,5.0,77922.0,No
+Support,40.0,12.8,Male,Master's,5.0,79915.0,No
+HR,42.0,15.7,Male,Bachelor's,1.0,93754.0,No
+Sales,47.0,17.0,Male,,3.0,81274.0,No
+Support,31.0,,,,,77394.0,No
+Engineering,26.0,2.2,Other,,5.0,71297.0,No
+Marketing,37.0,8.3,,PhD,4.0,73313.0,No
+Support,49.0,15.1,Other,PhD,2.0,96484.0,No
+Sales,48.0,17.6,,,4.0,83422.0,No
+Support,39.0,7.1,Male,Master's,2.0,70847.0,No
+HR,35.0,8.9,Female,Bachelor's,2.0,69353.0,No
+Support,38.0,4.0,Other,High School,5.0,47888.0,No
+HR,47.0,14.9,,,1.0,92259.0,No
+HR,39.0,16.5,Other,Bachelor's,1.0,101098.0,No
+Finance,42.0,10.9,Male,PhD,5.0,67645.0,No
+HR,42.0,8.2,,Master's,4.0,83105.0,No
+HR,41.0,17.5,Other,,,84347.0,No
+Support,34.0,5.5,Female,PhD,4.0,74607.0,No
+Support,42.0,4.9,Other,High School,4.0,62198.0,No
+Marketing,37.0,6.2,Male,Master's,,77892.0,No
+Marketing,32.0,4.1,Male,,4.0,61971.0,No
+Sales,45.0,,Other,PhD,,86258.0,No
+Engineering,32.0,4.4,Male,High School,2.0,95825.0,No
+HR,23.0,1.6,Male,PhD,5.0,49275.0,No
+HR,28.0,5.1,Male,,3.0,54379.0,No
+Support,43.0,13.5,Male,High School,4.0,83355.0,No
+Support,34.0,,Male,High School,5.0,73287.0,No
+Support,26.0,6.0,,Bachelor's,4.0,,No
+Sales,29.0,9.2,Female,High School,4.0,74035.0,No
+Engineering,43.0,,Female,High School,3.0,108642.0,No
+HR,35.0,14.4,,Bachelor's,1.0,82564.0,Yes
+HR,,6.0,Female,Bachelor's,,69853.0,No
+HR,38.0,13.1,,High School,2.0,76658.0,Yes
+Sales,33.0,6.2,Female,Master's,,64107.0,No
+Finance,42.0,12.2,Female,High School,,83263.0,No
+HR,36.0,11.7,,,2.0,82550.0,No
+Finance,36.0,,Other,PhD,5.0,66949.0,No
+Marketing,30.0,2.7,Female,,2.0,62567.0,No
+Finance,30.0,9.1,Other,,4.0,69061.0,No
+HR,26.0,2.9,Male,Bachelor's,5.0,52805.0,No
+Marketing,25.0,,Other,Master's,5.0,72225.0,Yes
+HR,43.0,16.5,,Master's,1.0,99209.0,No
+HR,35.0,,Male,Bachelor's,2.0,73365.0,No
+Support,20.0,1.4,Female,High School,2.0,50454.0,No
+Support,46.0,17.8,,Bachelor's,2.0,86568.0,No
+Support,31.0,2.9,,PhD,2.0,49016.0,No
+Support,35.0,9.7,,,2.0,,No
+Sales,44.0,10.3,Male,Master's,,67895.0,No
+Marketing,30.0,4.0,Other,,,68270.0,No
+Marketing,30.0,3.1,,High School,4.0,66938.0,No
+Support,41.0,13.3,Female,Master's,4.0,76783.0,No
+Support,23.0,5.5,,Bachelor's,1.0,61645.0,Yes
+Engineering,46.0,9.3,Male,Master's,5.0,96518.0,No
+Engineering,43.0,9.6,Male,PhD,3.0,112029.0,No
+HR,42.0,17.7,Female,Bachelor's,1.0,92770.0,No
+Finance,38.0,7.8,Other,Master's,1.0,74143.0,No
+Finance,28.0,4.5,Female,PhD,2.0,60678.0,Yes
+Support,39.0,4.7,Male,PhD,3.0,65976.0,No
+Marketing,27.0,5.6,,,1.0,92524.0,Yes
+Engineering,29.0,3.4,,,,,No
+Engineering,34.0,6.0,Male,Bachelor's,1.0,74461.0,No
+Sales,47.0,19.2,,PhD,3.0,93734.0,Yes
+Engineering,41.0,12.9,Male,PhD,3.0,99642.0,No
+Support,,7.9,Female,Bachelor's,2.0,66427.0,No
+Sales,36.0,9.2,Female,High School,1.0,70336.0,No
+Engineering,41.0,,Other,Bachelor's,4.0,78155.0,No
+Support,38.0,16.8,Female,Master's,,86008.0,No
+Finance,38.0,,,PhD,,86355.0,No
+Support,36.0,6.4,Other,High School,5.0,54418.0,No
+Engineering,32.0,10.4,Other,Master's,,115241.0,No
+Support,27.0,3.0,Male,,5.0,67891.0,No
+Engineering,29.0,6.3,Other,,,65981.0,No
+Support,45.0,12.5,,High School,5.0,75909.0,No
+Engineering,40.0,9.7,Other,Master's,3.0,96705.0,No
+Support,,5.2,Other,Bachelor's,4.0,65424.0,No
+Marketing,32.0,2.3,Female,Master's,5.0,63865.0,No
+Sales,30.0,4.8,Female,Master's,3.0,53089.0,No
+HR,26.0,3.5,Male,PhD,5.0,52256.0,No
+Finance,37.0,6.5,,Bachelor's,,64882.0,No
+Sales,33.0,8.0,Other,Master's,3.0,58051.0,No
+Sales,33.0,9.7,Male,High School,2.0,69153.0,Yes
+HR,50.0,16.5,Female,Bachelor's,4.0,80548.0,No
+Sales,40.0,7.9,Female,PhD,,72477.0,No
+Sales,50.0,16.6,Other,,4.0,87621.0,No
+HR,30.0,,Other,Bachelor's,2.0,83286.0,No
+Finance,37.0,8.6,Other,Master's,2.0,,No
+Sales,34.0,9.5,,High School,5.0,75778.0,No
+Engineering,32.0,4.8,Other,High School,,87597.0,No
+HR,35.0,6.2,Female,Bachelor's,3.0,65580.0,No
+Marketing,34.0,5.5,Male,PhD,,71698.0,No
+Marketing,22.0,5.3,Male,Master's,1.0,70359.0,No
+Engineering,37.0,6.3,Female,,1.0,86864.0,No
+Support,39.0,16.9,,Bachelor's,,94864.0,No
+Marketing,39.0,,,High School,3.0,69469.0,No
+Marketing,27.0,3.0,Female,,5.0,55898.0,No
+Support,36.0,9.0,Male,High School,3.0,66472.0,No
+Support,45.0,14.6,,,5.0,74551.0,No
+Finance,41.0,11.6,Female,Bachelor's,2.0,74247.0,Yes
+Marketing,29.0,4.1,Other,High School,,85880.0,No
+Support,36.0,10.3,Female,Bachelor's,,85251.0,No
+Engineering,46.0,14.3,Other,Bachelor's,2.0,,No
+Support,35.0,1.5,Male,High School,2.0,51046.0,No
+Marketing,40.0,8.2,,PhD,2.0,90650.0,No
+Sales,32.0,9.1,Other,PhD,5.0,60047.0,No
+Engineering,26.0,,Other,PhD,4.0,62025.0,No
+Finance,39.0,3.8,Female,PhD,5.0,53695.0,No
+Engineering,34.0,5.1,Other,PhD,2.0,75566.0,No
+Support,31.0,8.1,,Master's,,62973.0,No
+HR,39.0,15.8,,,,76979.0,No
+HR,34.0,6.5,,High School,2.0,68095.0,No
+Marketing,33.0,4.9,Male,PhD,3.0,63154.0,No
+Support,25.0,2.7,Female,,,53398.0,No
+Support,33.0,,Other,Bachelor's,4.0,56837.0,Yes
+Sales,,1.7,Other,,,63841.0,No
+Finance,23.0,1.8,Male,Bachelor's,3.0,49288.0,No
+Sales,27.0,1.7,Male,High School,3.0,54262.0,No
+Support,47.0,18.0,,Master's,,109222.0,No
+Finance,35.0,7.1,Male,Bachelor's,4.0,72976.0,No
+Sales,33.0,5.2,,Master's,3.0,65770.0,No
+Support,44.0,15.1,Male,PhD,1.0,95912.0,Yes
+Support,23.0,1.4,Other,Bachelor's,1.0,44441.0,Yes
+Engineering,40.0,4.8,Other,PhD,,70840.0,No
+Marketing,,2.0,Female,PhD,5.0,53656.0,No
+Engineering,31.0,8.1,Female,Bachelor's,5.0,111877.0,No
+Finance,48.0,15.8,,Master's,2.0,82871.0,No
+Marketing,29.0,5.4,Other,High School,2.0,73836.0,No
+Engineering,37.0,9.3,Male,,1.0,103111.0,No
+Engineering,43.0,,Female,High School,4.0,117493.0,No
+HR,33.0,9.8,Other,High School,,68810.0,No
+Finance,42.0,8.6,Female,PhD,1.0,72413.0,No
+Engineering,48.0,14.8,Female,Master's,3.0,127744.0,No
+Finance,,9.0,Male,PhD,5.0,67550.0,No
+HR,49.0,17.9,Other,PhD,4.0,89493.0,No
+HR,30.0,3.9,Other,Master's,5.0,64817.0,No
+Support,34.0,11.9,,Master's,4.0,78092.0,No
+Finance,42.0,,Female,,,97273.0,No
+Finance,43.0,9.1,,High School,,66681.0,No
+HR,38.0,9.3,Other,High School,5.0,80364.0,No
+Support,42.0,16.3,Female,Bachelor's,4.0,88544.0,No
+Engineering,40.0,9.2,Other,,5.0,95157.0,No
+Engineering,40.0,9.9,Other,PhD,5.0,110484.0,No
+Engineering,42.0,11.4,,,4.0,100828.0,Yes
+Engineering,33.0,8.6,,High School,4.0,88116.0,No
+Finance,51.0,16.8,Male,High School,5.0,78574.0,Yes
+Support,,10.7,Other,Master's,5.0,75529.0,No
+Finance,36.0,11.1,Female,Master's,2.0,84913.0,Yes
+Engineering,30.0,1.4,Other,Bachelor's,3.0,63985.0,No
+Engineering,33.0,11.2,,High School,4.0,94703.0,No
+Engineering,46.0,9.4,Female,,5.0,94219.0,No
+Finance,33.0,4.2,Other,,3.0,69654.0,No
+HR,43.0,,Other,,2.0,81445.0,Yes
+Sales,25.0,1.4,Other,,,61748.0,No
+HR,39.0,11.5,Male,,3.0,82170.0,No
+Sales,28.0,1.6,,,4.0,64163.0,No
+Engineering,43.0,14.1,,Master's,,123578.0,No
+Engineering,26.0,2.6,Other,Bachelor's,3.0,75028.0,No
+HR,,2.2,Male,Bachelor's,,49717.0,No
+Finance,47.0,17.0,Other,Bachelor's,,81440.0,Yes
+Support,49.0,17.2,Male,PhD,4.0,99504.0,Yes
+Finance,30.0,7.3,Other,Bachelor's,3.0,66915.0,No
+Marketing,35.0,4.9,Other,PhD,1.0,73279.0,No
+Sales,37.0,5.3,Other,Master's,2.0,79373.0,Yes
+Engineering,31.0,6.3,Female,High School,,79102.0,No
+Finance,38.0,6.2,,Master's,3.0,73148.0,No
+Support,39.0,9.6,,Master's,5.0,86943.0,No
+Sales,30.0,4.1,Male,Bachelor's,,73933.0,Yes
+Sales,44.0,12.2,Other,Master's,2.0,78016.0,No
+Finance,31.0,3.8,Other,Master's,3.0,48686.0,No
+Sales,30.0,,Female,PhD,1.0,55825.0,No
+Finance,37.0,10.4,,,3.0,83789.0,No
+Support,33.0,5.8,Other,PhD,1.0,64027.0,No
+Sales,31.0,11.2,Female,PhD,4.0,65563.0,No
+Sales,28.0,4.3,Other,Bachelor's,4.0,,No
+Support,38.0,9.5,Female,,,69703.0,No
+Support,28.0,1.9,,,3.0,64014.0,No
+Marketing,,,Other,Master's,5.0,66888.0,No
+Support,39.0,13.4,,PhD,,90916.0,No
+Marketing,30.0,7.8,,Bachelor's,5.0,103627.0,No
+Engineering,39.0,10.0,,Master's,3.0,103475.0,No
+Support,50.0,17.8,,PhD,4.0,90029.0,No
+Sales,45.0,18.1,Male,Bachelor's,2.0,92447.0,Yes
+Support,33.0,4.3,Male,High School,3.0,60387.0,Yes
+Marketing,26.0,1.3,Male,PhD,5.0,51873.0,No
+Engineering,36.0,6.2,Other,High School,,81241.0,No
+Finance,46.0,12.9,Other,,4.0,88444.0,No
+Sales,38.0,16.3,Male,Master's,,81381.0,No
+HR,40.0,12.2,Male,,2.0,90641.0,No
+Finance,40.0,12.7,Other,Bachelor's,,77997.0,No
+Engineering,28.0,4.3,Male,High School,4.0,55731.0,No
+Sales,38.0,18.6,Female,,1.0,86058.0,No
+Sales,23.0,,Male,,,51747.0,No
+Engineering,36.0,10.5,Male,Master's,5.0,105140.0,No
+Finance,34.0,6.3,Male,Master's,1.0,54711.0,Yes
+Sales,42.0,13.5,Male,Bachelor's,5.0,71919.0,No
+Engineering,33.0,9.7,Other,,,110082.0,No
+Engineering,33.0,13.0,,PhD,1.0,99997.0,No
+Finance,35.0,11.9,Male,Bachelor's,4.0,88017.0,No
+HR,33.0,4.7,Other,High School,2.0,60895.0,No
+Finance,,,,High School,2.0,68133.0,No
+Engineering,38.0,11.1,Male,Bachelor's,1.0,92466.0,No
+Finance,,7.2,Other,PhD,2.0,51548.0,Yes
+HR,45.0,15.4,Male,,4.0,98843.0,No
+Support,35.0,13.0,,,2.0,82650.0,Yes
+HR,36.0,11.4,Other,High School,4.0,76673.0,No
+Sales,32.0,5.7,Other,Bachelor's,,60997.0,No
+Sales,38.0,18.7,,,3.0,79323.0,No
+HR,43.0,16.5,,,4.0,82795.0,No
+Marketing,34.0,4.0,Other,PhD,,77572.0,No
+Marketing,35.0,4.3,Female,High School,1.0,78990.0,No
+HR,35.0,8.7,Female,High School,4.0,74925.0,No
+Marketing,28.0,3.4,Female,,5.0,71240.0,No
+Marketing,34.0,3.8,Male,Bachelor's,4.0,51566.0,No
+Support,43.0,,Male,Bachelor's,4.0,84401.0,No
+Engineering,,4.2,Female,Bachelor's,3.0,73950.0,No
+Support,33.0,1.9,Male,PhD,3.0,65288.0,No
+Sales,37.0,7.8,Male,Master's,3.0,66609.0,No
+Support,32.0,5.8,Other,Master's,5.0,55823.0,No
+HR,48.0,17.9,Other,PhD,5.0,111632.0,No
+HR,34.0,6.7,Male,,2.0,84021.0,No
+Marketing,32.0,5.3,Female,Master's,3.0,58576.0,No
+HR,32.0,6.4,Female,PhD,,66361.0,No
+Engineering,,4.9,Female,,1.0,94613.0,No
+HR,39.0,10.0,Other,PhD,4.0,74613.0,No
+Sales,46.0,15.7,Other,High School,,78561.0,No
+Engineering,22.0,4.2,,Bachelor's,3.0,80074.0,No
+HR,50.0,16.5,Other,,5.0,93097.0,No
+HR,,14.2,Other,Bachelor's,2.0,82904.0,No
+HR,42.0,17.8,Other,Bachelor's,5.0,100366.0,No
+Finance,49.0,17.2,Other,PhD,,96492.0,No
+Marketing,24.0,3.4,Male,,4.0,63289.0,No
+HR,30.0,4.3,,Bachelor's,3.0,52654.0,Yes
+Engineering,36.0,13.2,,Master's,3.0,97424.0,No
+Finance,29.0,2.2,Female,Bachelor's,4.0,67543.0,No
+HR,29.0,6.6,Male,PhD,5.0,68412.0,No
+Support,40.0,11.9,,PhD,1.0,77137.0,No
+Support,42.0,10.7,Other,,2.0,90221.0,No
+Sales,36.0,7.9,Male,,3.0,72855.0,No
+HR,33.0,6.4,Other,PhD,1.0,60263.0,No
+Finance,35.0,13.8,Other,PhD,5.0,91300.0,No
+Marketing,28.0,1.2,Male,Bachelor's,5.0,60093.0,No
+HR,34.0,9.3,Male,,,78195.0,No
+Sales,38.0,12.1,Other,Bachelor's,1.0,88868.0,No
+Support,35.0,8.9,Other,Master's,1.0,78155.0,No
+Support,34.0,7.0,Male,High School,4.0,77895.0,No
+Marketing,32.0,9.1,Other,PhD,3.0,84466.0,No
+Marketing,30.0,2.3,Female,Master's,2.0,63614.0,No
+Engineering,33.0,2.4,Other,High School,1.0,81576.0,Yes
+Sales,45.0,20.0,Male,High School,,78980.0,No
+HR,28.0,5.5,,,5.0,70827.0,No
+Engineering,37.0,7.7,,PhD,,106868.0,No
+Marketing,31.0,8.9,Other,Master's,,81929.0,No
+Support,37.0,11.7,,Master's,1.0,73867.0,No
+Finance,40.0,16.7,Male,Bachelor's,2.0,91561.0,No
+Sales,30.0,5.5,Female,,2.0,,No
+Engineering,32.0,7.7,Male,Bachelor's,1.0,91567.0,Yes
+Finance,33.0,7.7,Other,High School,5.0,73465.0,Yes
+Finance,26.0,1.5,Other,High School,5.0,54878.0,No
+Sales,42.0,9.4,Female,,1.0,78449.0,Yes
+Finance,35.0,,Female,Bachelor's,4.0,87537.0,No
+HR,29.0,5.3,,High School,3.0,57721.0,No
+Sales,38.0,16.3,Male,Bachelor's,3.0,88148.0,Yes
+Finance,33.0,5.7,,,3.0,68063.0,No
+HR,40.0,15.6,Male,Master's,3.0,89143.0,No
+Finance,41.0,12.4,Female,High School,,73211.0,No
+Support,27.0,7.6,,Bachelor's,4.0,77611.0,No
+HR,47.0,11.4,Female,Bachelor's,3.0,81669.0,No
+Support,28.0,5.2,Female,Master's,3.0,65662.0,No
+Support,30.0,5.4,Other,,1.0,64375.0,No
+Finance,37.0,13.8,Other,PhD,3.0,76569.0,No
+Support,43.0,13.8,Other,,5.0,74582.0,Yes
+Finance,35.0,,Other,Bachelor's,,79461.0,No
+HR,37.0,3.0,Other,Master's,3.0,63751.0,No
+Support,33.0,6.5,Female,High School,4.0,65381.0,No
+Support,39.0,11.8,Female,High School,4.0,82612.0,No
+Finance,,10.7,Male,High School,3.0,80500.0,No
+Support,47.0,14.6,Female,PhD,1.0,102635.0,No
+HR,33.0,1.2,Female,Master's,3.0,48739.0,No
+Engineering,29.0,8.3,Other,Bachelor's,,90687.0,No
+Finance,24.0,4.1,Female,High School,5.0,58161.0,No
+HR,37.0,7.1,Other,High School,5.0,67144.0,No
+Support,19.0,3.1,Female,High School,,55922.0,No
+Finance,44.0,15.7,Other,High School,,95268.0,No
+Engineering,34.0,9.6,Male,Bachelor's,,97951.0,No
+Finance,40.0,11.3,Male,Bachelor's,2.0,83994.0,No
+Sales,36.0,8.2,Female,,4.0,69276.0,No
+Support,40.0,12.9,,,4.0,76532.0,No
+Sales,32.0,,Other,Master's,5.0,68751.0,No
+Sales,40.0,18.3,Female,High School,4.0,91263.0,No
+Sales,44.0,12.8,Other,PhD,3.0,66450.0,No
+HR,44.0,,Other,PhD,1.0,76777.0,Yes
+Support,33.0,,Female,Bachelor's,1.0,46049.0,No
+HR,37.0,9.8,Female,,4.0,88022.0,No
+Finance,39.0,16.4,Female,Master's,3.0,89320.0,No
+Engineering,31.0,12.4,Other,High School,4.0,103191.0,No
+Marketing,31.0,5.9,Other,Master's,1.0,72776.0,No
+Marketing,37.0,7.3,Female,Bachelor's,3.0,67518.0,No
+Sales,49.0,17.4,,Bachelor's,3.0,86561.0,No
+HR,42.0,17.1,,High School,2.0,98650.0,No
+Sales,40.0,12.4,Other,PhD,5.0,74906.0,No
+Marketing,26.0,3.2,Other,High School,5.0,73632.0,No
+Engineering,35.0,9.6,,PhD,5.0,93054.0,No
+Sales,44.0,17.4,,Bachelor's,5.0,78161.0,No
+Marketing,32.0,5.6,Other,High School,,77320.0,No
+Support,33.0,10.7,,High School,,85130.0,No
+Marketing,33.0,,Male,Master's,5.0,82531.0,No
+HR,41.0,10.7,,Bachelor's,2.0,84814.0,Yes
+Engineering,34.0,6.9,Other,PhD,3.0,87515.0,No
+Finance,34.0,8.7,Female,Master's,3.0,78371.0,No
+Finance,33.0,4.4,Female,PhD,3.0,63187.0,No
+Engineering,48.0,13.7,Female,Master's,5.0,105771.0,No
+Marketing,29.0,1.3,Male,PhD,2.0,52626.0,No
+HR,28.0,1.7,Other,PhD,5.0,55336.0,No
+Finance,33.0,2.7,,PhD,4.0,56380.0,No
+Engineering,38.0,13.4,Male,Master's,4.0,118129.0,No
+Sales,39.0,6.8,,High School,1.0,52983.0,Yes
+Finance,51.0,18.0,Female,Master's,,96970.0,No
+Sales,43.0,10.2,,PhD,3.0,79022.0,No
+Engineering,,13.1,Other,Master's,4.0,110728.0,No
+Engineering,36.0,14.2,,Master's,3.0,118700.0,No
+Engineering,38.0,9.0,,Master's,1.0,84724.0,No
+Marketing,33.0,3.9,Male,Master's,2.0,71169.0,Yes
+Finance,32.0,6.7,Other,Bachelor's,4.0,59098.0,Yes
+Sales,42.0,15.6,Other,PhD,5.0,85234.0,No
+Support,32.0,,,,2.0,69152.0,No
+Support,27.0,3.3,,Master's,4.0,66893.0,No
+Support,45.0,14.6,,PhD,1.0,90843.0,No
+Engineering,44.0,8.4,,Master's,2.0,99485.0,No
+Finance,49.0,17.0,Male,,5.0,86674.0,No
+Finance,35.0,6.5,Female,,1.0,63977.0,No
+Support,33.0,7.8,Female,PhD,,72231.0,No
+Finance,37.0,12.9,Female,High School,,88732.0,No
+Engineering,32.0,3.9,Male,,1.0,80516.0,No
+Support,,8.4,Other,,4.0,66127.0,No
+Finance,47.0,17.0,Female,Bachelor's,1.0,92816.0,No
+Engineering,30.0,2.8,Male,PhD,1.0,88482.0,No
+Sales,32.0,1.4,Female,High School,2.0,49619.0,No
+Finance,35.0,4.7,Other,Bachelor's,1.0,66267.0,No
+Marketing,22.0,2.6,Other,Bachelor's,2.0,46718.0,No
+Support,42.0,13.6,,Bachelor's,5.0,85825.0,No
+Marketing,23.0,1.8,Female,High School,2.0,57111.0,Yes
+Engineering,23.0,1.0,Other,PhD,3.0,64201.0,No
+Engineering,33.0,13.3,Other,Bachelor's,5.0,104778.0,No
+Marketing,29.0,2.7,,Bachelor's,,59303.0,No
+Finance,48.0,16.2,,PhD,3.0,103194.0,No
+Engineering,33.0,6.5,Other,PhD,3.0,97005.0,No
+Sales,40.0,10.9,Female,Master's,,79293.0,No
+Marketing,38.0,7.0,Other,,4.0,74652.0,No
+HR,51.0,16.5,Other,PhD,1.0,99904.0,No
+Sales,26.0,4.1,Male,Bachelor's,,56533.0,No
+Finance,,,Female,Master's,,75114.0,No
+Support,32.0,13.3,Other,High School,5.0,87618.0,No
+Finance,24.0,1.4,,Master's,1.0,47580.0,No
+HR,45.0,13.3,,PhD,1.0,75410.0,No
+Sales,48.0,19.7,Male,,3.0,97473.0,No
+Support,45.0,17.6,Female,Master's,4.0,102812.0,No
+Finance,43.0,16.2,Female,Bachelor's,5.0,93106.0,No
+HR,40.0,9.1,Male,,3.0,72199.0,No
+Sales,31.0,8.2,Other,,,57281.0,No
+Engineering,27.0,4.4,Male,,,70404.0,No
+HR,33.0,3.8,,Master's,2.0,58152.0,No
+Support,38.0,11.0,Male,Master's,4.0,72515.0,No
+Engineering,36.0,7.4,Other,High School,2.0,101450.0,No
+Sales,27.0,1.3,Other,Bachelor's,3.0,46944.0,No
+Sales,33.0,4.6,Female,High School,4.0,61644.0,No
+Marketing,27.0,1.1,Male,PhD,4.0,55328.0,No
+Finance,44.0,15.0,Male,Master's,,84250.0,No
+Sales,37.0,13.3,Female,PhD,2.0,80219.0,No
+Sales,37.0,12.4,Other,Master's,3.0,82976.0,No
+Sales,35.0,2.6,Male,,2.0,57380.0,No
+HR,36.0,10.6,,High School,1.0,87172.0,No
+Support,48.0,12.7,,High School,3.0,82908.0,No
+Marketing,26.0,5.4,Other,High School,1.0,86826.0,No
+Marketing,24.0,2.8,Male,,3.0,58206.0,No
+Marketing,,9.1,,,,87091.0,No
+Engineering,29.0,2.3,Other,Bachelor's,1.0,63712.0,No
+Support,29.0,4.5,Other,,4.0,59403.0,No
+Finance,38.0,14.2,Other,Bachelor's,2.0,86206.0,No
+Sales,50.0,19.4,Female,Bachelor's,5.0,85364.0,Yes
+Marketing,30.0,1.0,,,4.0,55190.0,Yes
+Finance,39.0,8.6,,,5.0,82485.0,No
+Marketing,34.0,2.8,Other,Master's,,59720.0,No
+HR,37.0,15.2,,Master's,2.0,86760.0,No
+HR,40.0,13.6,,Master's,4.0,81104.0,Yes
+Support,,,Other,Master's,3.0,56314.0,No
+Marketing,36.0,4.2,Female,High School,5.0,70379.0,No
+Support,33.0,6.1,,Bachelor's,,79205.0,No
+Sales,38.0,5.6,Male,Master's,,63596.0,No
+Sales,46.0,15.4,,High School,5.0,66647.0,No
+Support,46.0,17.1,,Master's,3.0,88311.0,No
+Sales,45.0,14.8,Male,Bachelor's,4.0,70217.0,Yes
+Engineering,41.0,13.7,Male,PhD,5.0,105418.0,No
+Finance,43.0,13.5,Male,Bachelor's,,67523.0,Yes
+Sales,37.0,9.6,,,1.0,72554.0,No
+Support,41.0,13.2,Female,PhD,,75575.0,No
+HR,39.0,12.9,Other,Master's,1.0,94836.0,No
+Support,30.0,7.5,Female,,5.0,71171.0,No
+HR,28.0,6.6,Female,,4.0,72808.0,No
+Engineering,31.0,7.7,Female,High School,,77307.0,Yes
+Finance,41.0,15.2,Other,,4.0,89469.0,No
+Sales,31.0,1.6,Other,Bachelor's,3.0,49058.0,No
+HR,22.0,5.3,Other,Bachelor's,2.0,56128.0,No
+HR,51.0,17.8,Male,,3.0,86403.0,No
+Support,42.0,14.9,Other,,5.0,87338.0,No
+Support,29.0,2.5,Male,Master's,3.0,47158.0,No
+Finance,46.0,15.6,Male,PhD,1.0,102267.0,No
+Support,34.0,10.3,Other,Bachelor's,2.0,68167.0,Yes
+Engineering,39.0,6.1,Female,PhD,5.0,104444.0,No
+Engineering,45.0,14.2,Female,Bachelor's,5.0,117267.0,Yes
+Finance,28.0,1.3,Male,Master's,3.0,54272.0,Yes
+Finance,50.0,14.8,,,4.0,94351.0,No
+Support,45.0,7.6,Female,PhD,2.0,61990.0,No
+Sales,25.0,2.0,Female,,4.0,62688.0,No
+Support,30.0,2.3,Female,Bachelor's,,77695.0,No
+Marketing,33.0,7.0,Female,High School,,63941.0,No
+Sales,28.0,1.7,Other,Master's,1.0,54987.0,No
+Sales,49.0,19.9,Female,,,84459.0,No
+HR,47.0,,Other,,,83356.0,No
+Support,42.0,4.6,Other,High School,4.0,65095.0,No
+Marketing,27.0,2.7,Other,High School,,67626.0,No
+Marketing,25.0,1.7,Female,High School,3.0,40000.0,Yes
+HR,33.0,10.3,,,5.0,78520.0,No
+Engineering,40.0,11.6,Male,Master's,,125170.0,No
+Support,44.0,,Female,,5.0,83404.0,Yes
+Engineering,26.0,1.3,Female,Master's,3.0,56677.0,No
+Engineering,43.0,12.3,Male,,,105312.0,No
+Marketing,24.0,4.3,Female,High School,5.0,69893.0,No
+Sales,28.0,1.7,Other,High School,1.0,40246.0,Yes
+HR,27.0,4.1,,,5.0,62011.0,No
+Engineering,36.0,6.4,Female,PhD,5.0,86771.0,No
+Engineering,32.0,2.8,,Bachelor's,5.0,89745.0,No
+Sales,36.0,,Female,Master's,4.0,45251.0,No
+Engineering,48.0,13.5,Other,Bachelor's,4.0,114990.0,No
+Finance,42.0,11.0,Other,PhD,3.0,82528.0,No
+Engineering,45.0,12.6,Other,Bachelor's,5.0,112686.0,No
+Support,31.0,8.8,Male,High School,3.0,69242.0,No
+Finance,42.0,14.6,Female,High School,1.0,93088.0,Yes
+Engineering,36.0,12.6,Male,Master's,,104168.0,No
+Support,29.0,8.2,Male,PhD,5.0,74564.0,No
+Marketing,25.0,8.3,,Bachelor's,4.0,84616.0,No
+Finance,33.0,13.1,,Master's,4.0,79525.0,No
+Support,35.0,8.7,Female,High School,,68435.0,No
+HR,31.0,,Female,,1.0,49821.0,Yes
+HR,42.0,8.1,Female,,4.0,67218.0,No
+HR,34.0,,Other,Master's,3.0,56900.0,No
+Finance,,11.0,,PhD,3.0,89932.0,No
+HR,37.0,10.2,,PhD,1.0,72760.0,No
+Sales,32.0,9.4,Male,Bachelor's,5.0,69732.0,No
+Sales,39.0,17.6,Other,PhD,2.0,84304.0,Yes
+HR,30.0,2.3,Female,,2.0,65307.0,Yes
+Finance,49.0,17.2,Other,Bachelor's,3.0,92286.0,No
+Sales,42.0,16.3,Other,High School,1.0,82062.0,Yes
+Support,36.0,10.1,,Bachelor's,5.0,78381.0,No
+Sales,45.0,19.0,Male,,,77767.0,No
+Support,37.0,9.3,Male,,4.0,77030.0,No
+Engineering,36.0,8.1,,PhD,,71878.0,No
+HR,39.0,,Female,,1.0,91834.0,No
+Support,37.0,11.2,Other,High School,,85411.0,No
+HR,32.0,6.8,Male,High School,,71468.0,No
+Sales,43.0,18.7,Female,Bachelor's,4.0,85461.0,No
+Engineering,26.0,1.9,Female,,5.0,54572.0,No
+HR,,7.1,Female,,,76525.0,No
+Marketing,31.0,4.9,Male,Master's,,61669.0,No
+Finance,28.0,4.4,Other,High School,,59382.0,No
+Support,44.0,17.8,Other,Bachelor's,4.0,94948.0,No
+Marketing,28.0,1.8,,High School,4.0,58590.0,No
+Marketing,,7.3,,Master's,2.0,77570.0,Yes
+Support,45.0,14.6,Other,PhD,2.0,90282.0,No
+Finance,45.0,13.9,Male,High School,4.0,79710.0,No
+HR,,,Female,Master's,4.0,66301.0,No
+Support,31.0,10.3,Male,,,74751.0,No
+Marketing,29.0,5.3,Other,Bachelor's,2.0,69621.0,No
+HR,36.0,,Other,PhD,3.0,,No
+Sales,37.0,13.3,Female,PhD,,89890.0,No
+Support,36.0,5.5,Male,Master's,3.0,65255.0,No
+Sales,51.0,18.9,,,5.0,104046.0,No
+Engineering,31.0,,Other,High School,2.0,70648.0,No
+Marketing,26.0,2.7,,,5.0,66211.0,No
+Marketing,34.0,7.6,Male,,2.0,71767.0,Yes
+Finance,45.0,12.9,Other,,1.0,78558.0,No
+HR,41.0,16.6,Female,Bachelor's,1.0,102658.0,Yes
+Support,29.0,6.7,,PhD,4.0,68310.0,No
+Finance,41.0,9.4,,High School,,74722.0,No
+Finance,37.0,4.1,,,5.0,72221.0,No
+Finance,38.0,,,High School,1.0,87567.0,No
+HR,33.0,5.5,Other,Bachelor's,,75163.0,No
+Finance,39.0,14.3,,Bachelor's,5.0,75352.0,Yes
+Engineering,36.0,10.1,Male,Bachelor's,,104864.0,No
+Sales,38.0,5.3,Other,Bachelor's,5.0,,No
+Engineering,38.0,13.0,Male,PhD,5.0,127512.0,No
+Support,34.0,6.0,,High School,1.0,52903.0,No
+Finance,35.0,9.9,Other,Bachelor's,3.0,72683.0,No
+Engineering,44.0,11.7,Male,Master's,5.0,116818.0,Yes
+Sales,38.0,,Male,Bachelor's,2.0,80845.0,No
+Sales,36.0,10.1,Other,PhD,2.0,82727.0,No
+HR,40.0,,Female,Bachelor's,2.0,66802.0,No
+Sales,22.0,,Other,Master's,,74035.0,No
+Sales,44.0,19.3,Female,,3.0,78183.0,No
+Marketing,32.0,2.9,Female,Bachelor's,1.0,80139.0,No
+Sales,33.0,3.4,Male,Bachelor's,3.0,44305.0,No
+Engineering,34.0,2.5,Female,,1.0,98960.0,No
+HR,35.0,9.9,Male,Bachelor's,2.0,91183.0,No
+HR,,16.8,,,2.0,82543.0,No
+HR,44.0,7.4,Other,PhD,4.0,50047.0,No
+Support,,15.5,Female,,5.0,90287.0,No
+Support,39.0,13.7,Male,Bachelor's,4.0,71036.0,No
+Sales,34.0,2.5,Other,,4.0,55122.0,No
+Support,,13.7,,PhD,3.0,88513.0,No
+HR,31.0,11.0,Male,High School,5.0,77769.0,Yes
+Finance,26.0,1.1,Female,Bachelor's,5.0,54961.0,No
+Finance,23.0,1.2,,Bachelor's,2.0,50282.0,Yes
+Sales,36.0,16.6,Other,Master's,,79901.0,No
+HR,41.0,15.4,Other,High School,3.0,83733.0,No
+Engineering,40.0,,Male,Bachelor's,1.0,90955.0,No
+Finance,37.0,5.9,Male,PhD,,55761.0,Yes
+Support,32.0,10.0,,High School,1.0,70036.0,No
+Finance,36.0,6.8,Female,High School,5.0,70747.0,No
+Finance,39.0,7.8,Male,PhD,1.0,78558.0,No
+HR,30.0,2.2,Male,Bachelor's,3.0,61482.0,No
+Engineering,43.0,12.9,Other,High School,1.0,104589.0,No
+Marketing,27.0,4.9,Other,,5.0,,No
+Engineering,34.0,7.8,Female,,,86147.0,No
+Engineering,45.0,10.5,Male,High School,,90262.0,No
+Engineering,36.0,10.4,Other,Bachelor's,1.0,103268.0,No
+Support,36.0,13.4,Male,Bachelor's,,87468.0,No
+Support,35.0,3.0,,High School,4.0,59542.0,No
+Finance,26.0,3.4,,Bachelor's,5.0,72148.0,No
+Marketing,42.0,9.4,Male,High School,1.0,89665.0,No
+Marketing,39.0,7.8,Male,PhD,4.0,75039.0,No
+Sales,40.0,9.5,Male,High School,5.0,54826.0,Yes
+Sales,27.0,,,,4.0,61476.0,No
+Sales,37.0,11.1,Other,Master's,,75533.0,No
+Support,45.0,,Female,High School,2.0,98032.0,No
+Engineering,42.0,8.8,Male,Bachelor's,5.0,87678.0,No
+Finance,36.0,6.0,,Master's,4.0,70027.0,No
+Finance,29.0,2.3,,PhD,5.0,44994.0,No
+HR,,2.5,,PhD,,71077.0,No
+Marketing,39.0,8.2,,PhD,,68231.0,No
+HR,38.0,10.2,Other,,3.0,81551.0,No
+Support,45.0,16.8,Other,Master's,1.0,88205.0,No
+HR,33.0,10.6,Female,,,78441.0,No
+Sales,41.0,,Other,Master's,5.0,82712.0,No
+Finance,33.0,,,PhD,3.0,78286.0,No
+Finance,39.0,7.0,Other,Bachelor's,1.0,68655.0,No
+Marketing,36.0,,Other,Bachelor's,2.0,85355.0,No
+Support,41.0,14.5,Female,,,92785.0,No
+HR,38.0,12.3,,,1.0,,No
+Marketing,32.0,4.9,Male,,1.0,63349.0,No
+HR,38.0,10.8,Other,Master's,3.0,71369.0,No
+Marketing,32.0,5.0,Other,,3.0,55278.0,No
+Engineering,24.0,2.7,,,,66936.0,No
+Finance,42.0,16.2,Other,Master's,3.0,103151.0,No
+Marketing,41.0,7.1,Female,Master's,2.0,69573.0,No
+Finance,,7.8,Male,,,61064.0,No
+HR,33.0,8.5,Female,PhD,4.0,82705.0,No
+Finance,41.0,15.3,,Master's,3.0,88881.0,No
+Engineering,34.0,,,Bachelor's,,88973.0,No
+Marketing,36.0,7.5,Female,Master's,2.0,71276.0,Yes
+Marketing,35.0,6.7,Female,Bachelor's,4.0,88701.0,No
+HR,35.0,4.2,Male,Master's,5.0,60816.0,No
+Marketing,35.0,9.7,Female,PhD,4.0,72480.0,No
+Finance,34.0,6.3,Female,High School,2.0,65540.0,Yes
+Finance,42.0,12.8,,High School,1.0,79877.0,No
+Engineering,29.0,5.9,,Bachelor's,3.0,70987.0,No
+Sales,44.0,17.8,Female,,3.0,83991.0,No
+Support,48.0,16.0,Female,PhD,,87329.0,No
+Support,34.0,1.8,Male,Master's,2.0,61861.0,No
+Engineering,46.0,14.7,Female,PhD,1.0,138521.0,No
+Sales,26.0,3.5,Female,Master's,3.0,59093.0,Yes
+Engineering,39.0,8.7,Other,Master's,4.0,77068.0,No
+HR,51.0,17.9,Male,Bachelor's,4.0,86854.0,No
+Finance,41.0,9.1,Female,,,75320.0,No
+HR,43.0,16.2,Female,Master's,3.0,94500.0,No
+HR,31.0,7.9,Female,Master's,5.0,74455.0,No
+Support,41.0,13.6,,Master's,4.0,79036.0,No
+Marketing,32.0,4.4,Male,Bachelor's,1.0,69411.0,No
+Finance,31.0,,Female,,1.0,62340.0,No
+Sales,,10.7,Other,High School,4.0,64934.0,No
+HR,44.0,11.9,Other,High School,2.0,77501.0,No
+Support,22.0,,Male,,2.0,59199.0,Yes
+Support,32.0,9.1,Male,Master's,4.0,78951.0,No
+Marketing,32.0,,Female,Bachelor's,5.0,77962.0,No
+Marketing,30.0,3.9,Other,Master's,5.0,51064.0,No
+Support,45.0,17.9,Female,PhD,3.0,98213.0,No
+Marketing,36.0,8.5,Male,Master's,5.0,83585.0,No
+Sales,36.0,9.2,Other,Master's,3.0,65404.0,Yes
+Marketing,30.0,6.4,Other,,4.0,66788.0,No
+Engineering,33.0,,,PhD,2.0,86546.0,No
+Marketing,37.0,8.5,Male,,1.0,81376.0,Yes
+HR,28.0,6.3,Other,High School,2.0,68299.0,No
+HR,36.0,13.6,Other,,1.0,84916.0,No
+Sales,,3.7,Female,PhD,5.0,64191.0,No
+Finance,40.0,14.5,Female,Master's,5.0,93896.0,No
+Support,32.0,5.9,Male,PhD,1.0,76348.0,No
+Support,,1.4,Other,Bachelor's,3.0,52766.0,No
+HR,34.0,12.2,,Bachelor's,4.0,80029.0,No
+Support,37.0,11.2,Male,Bachelor's,3.0,80587.0,No
+Sales,34.0,,Female,High School,2.0,60125.0,No
+Engineering,32.0,5.4,,Bachelor's,5.0,81891.0,No
+Marketing,31.0,2.0,Female,Bachelor's,,75557.0,No
+Marketing,26.0,7.6,Male,Master's,2.0,80323.0,No
+Marketing,31.0,6.9,Male,,2.0,81129.0,No
+Sales,27.0,,Female,,3.0,71629.0,No
+HR,41.0,13.2,Male,Bachelor's,,79468.0,No
+Support,,6.5,,PhD,1.0,68241.0,Yes
+HR,31.0,1.8,Other,PhD,3.0,47448.0,No
+Finance,36.0,13.3,Other,Bachelor's,1.0,83923.0,No
+Marketing,36.0,9.8,Female,Master's,2.0,86536.0,No
+Marketing,33.0,8.4,Other,,5.0,90145.0,Yes
+Sales,40.0,13.7,Female,Bachelor's,1.0,85094.0,Yes
+Sales,47.0,18.4,,PhD,,96890.0,No
+Engineering,29.0,5.4,Female,,5.0,84229.0,No
+Sales,36.0,12.4,,Bachelor's,,67012.0,No
+Support,37.0,6.7,Female,,4.0,84302.0,No
+Engineering,35.0,8.6,Male,Master's,,85933.0,No
+Engineering,37.0,13.9,Other,High School,1.0,122095.0,No
+Engineering,41.0,13.7,Male,Bachelor's,4.0,103081.0,No
+Marketing,30.0,8.6,Other,Bachelor's,,75955.0,No
+Finance,38.0,14.7,,PhD,2.0,93399.0,No
+Support,37.0,8.2,Female,Master's,1.0,76298.0,No
+Support,30.0,4.5,Male,PhD,4.0,59455.0,No
+HR,29.0,1.2,Other,PhD,3.0,50786.0,No
+Sales,31.0,,Female,Master's,4.0,54471.0,No
+HR,26.0,4.5,,PhD,,75920.0,No
+Support,37.0,1.5,,Bachelor's,5.0,54243.0,No
+Marketing,43.0,,,Bachelor's,1.0,73531.0,No
+Finance,26.0,4.1,,Bachelor's,,68670.0,No
+Support,48.0,16.4,Male,Bachelor's,3.0,103640.0,Yes
+Sales,40.0,14.1,Other,Bachelor's,3.0,74256.0,No
+Finance,39.0,10.0,Female,Bachelor's,4.0,80249.0,No
+Support,46.0,12.0,Male,Master's,1.0,84196.0,No
+Engineering,27.0,3.4,Female,PhD,3.0,66937.0,No
+Marketing,30.0,5.1,Female,,4.0,60578.0,No
+Support,35.0,,Male,PhD,,79565.0,No
+Engineering,25.0,2.2,Other,Master's,4.0,69991.0,No
+Support,29.0,3.6,Female,PhD,3.0,60530.0,No
+Marketing,35.0,4.8,Female,,2.0,62159.0,No
+HR,33.0,3.0,Female,,5.0,61660.0,No
+Engineering,,7.8,Female,Bachelor's,5.0,101832.0,Yes
+Finance,42.0,11.8,,Master's,5.0,77331.0,No
+Support,33.0,10.6,Other,Master's,1.0,80577.0,No
+Engineering,39.0,9.1,,Master's,5.0,,No
+Support,31.0,2.9,,High School,3.0,63910.0,No
+Finance,26.0,2.0,Other,Master's,1.0,60216.0,Yes
+Engineering,38.0,8.2,Other,High School,1.0,79225.0,No
+Marketing,29.0,4.5,Male,Bachelor's,3.0,63598.0,No
+Finance,27.0,5.3,Male,Master's,3.0,73106.0,No
+Engineering,38.0,3.0,,High School,3.0,70564.0,Yes
+HR,33.0,13.3,,PhD,4.0,83095.0,No
+HR,36.0,5.6,Other,Bachelor's,1.0,63580.0,No
+Support,28.0,,Other,High School,,68640.0,No
+HR,28.0,6.3,Female,,1.0,72917.0,No
+Marketing,27.0,1.2,Female,Bachelor's,1.0,61009.0,No
+Support,,6.5,Male,,4.0,71382.0,No
+Marketing,45.0,8.8,Other,Bachelor's,2.0,85946.0,No
+Support,33.0,7.7,Male,Master's,,69587.0,No
+Marketing,37.0,7.8,Male,,,71611.0,No
+Engineering,41.0,12.8,Other,,2.0,106986.0,No
+Support,31.0,4.7,,Bachelor's,5.0,57165.0,No
+Support,35.0,5.9,,Bachelor's,4.0,61889.0,No
+Engineering,34.0,8.5,Male,Master's,2.0,93718.0,No
+Engineering,31.0,8.7,Male,,4.0,101057.0,No
+Marketing,32.0,5.5,Other,PhD,2.0,61926.0,No
+Finance,41.0,10.8,Other,Master's,5.0,63454.0,No
+Finance,42.0,15.0,Male,PhD,4.0,82693.0,No
+Marketing,38.0,9.8,Other,High School,5.0,83306.0,No
+Sales,41.0,7.2,,High School,,60783.0,No
+Engineering,31.0,6.7,Male,Master's,3.0,98536.0,No
+Sales,38.0,13.7,Male,,3.0,72580.0,No
+HR,26.0,7.6,Male,High School,4.0,74074.0,No
+HR,38.0,4.7,Other,Master's,,64802.0,No
+Marketing,,10.0,Female,Bachelor's,3.0,77217.0,No
+HR,39.0,6.8,Other,,2.0,75541.0,No
+Finance,41.0,13.2,,PhD,1.0,84126.0,Yes
+Finance,39.0,13.1,Male,High School,4.0,81244.0,Yes
+Finance,28.0,4.6,,Bachelor's,1.0,61095.0,No
+Engineering,35.0,8.7,Other,,1.0,87069.0,No
+Finance,29.0,4.3,Female,PhD,,46541.0,Yes
+Sales,32.0,6.3,Other,,2.0,74723.0,No
+Sales,42.0,7.3,Female,,,72145.0,No
+Sales,36.0,8.8,,Master's,3.0,86930.0,Yes
+Finance,47.0,18.0,Female,Master's,1.0,100500.0,Yes
+Engineering,37.0,11.7,Other,Bachelor's,3.0,99428.0,Yes
+Support,36.0,9.6,Female,High School,1.0,79010.0,No
+Finance,27.0,5.0,,High School,4.0,55233.0,No
+HR,33.0,3.8,Female,PhD,5.0,54213.0,No
+HR,29.0,1.8,Female,Master's,3.0,61712.0,No
+Finance,39.0,11.4,,PhD,2.0,79713.0,Yes
+HR,35.0,5.7,Female,Bachelor's,3.0,72940.0,No
+Sales,41.0,15.0,,PhD,2.0,76549.0,No
+Support,30.0,2.6,Other,PhD,4.0,53079.0,No
+Marketing,22.0,2.6,Female,High School,,41286.0,No
+Engineering,42.0,,Male,High School,3.0,97699.0,No
+HR,26.0,2.0,Female,,1.0,55004.0,No
+Engineering,43.0,14.2,Female,,5.0,119335.0,No
+Support,40.0,4.4,Female,Master's,1.0,71865.0,No
+Engineering,41.0,13.4,Female,Bachelor's,4.0,121006.0,No
+Support,44.0,17.7,,,2.0,94814.0,No
+Marketing,35.0,8.3,Male,Bachelor's,3.0,77937.0,No
+HR,36.0,4.6,Male,,1.0,69173.0,Yes
+Marketing,28.0,,Other,High School,2.0,65024.0,No
+Support,37.0,9.1,Male,High School,4.0,71432.0,No
+Finance,31.0,9.8,Female,,,72435.0,No
+Marketing,33.0,7.8,,Master's,1.0,81472.0,Yes
+Engineering,35.0,6.2,,,,100812.0,No
+Finance,45.0,13.6,Male,Master's,2.0,91121.0,No
+Sales,47.0,8.9,Other,PhD,5.0,61969.0,No
+Sales,32.0,,Other,Master's,,,No
+HR,33.0,5.1,Female,Master's,4.0,68312.0,No
+Marketing,29.0,,Female,High School,,64338.0,No
+Sales,33.0,4.4,Male,Master's,1.0,62497.0,No
+Engineering,33.0,12.8,,High School,,105595.0,No
+HR,34.0,10.3,Male,,3.0,79209.0,No
+Support,26.0,,Female,PhD,4.0,49460.0,No
+Finance,35.0,11.8,Male,Bachelor's,5.0,77615.0,No
+Marketing,25.0,5.9,,,5.0,81071.0,Yes
+Marketing,43.0,7.6,Female,,2.0,78498.0,No
+Marketing,37.0,8.8,,Bachelor's,5.0,68991.0,No
+HR,42.0,15.2,,Master's,2.0,80587.0,No
+HR,28.0,2.8,Female,Bachelor's,1.0,67450.0,No
+HR,35.0,12.2,Male,Master's,2.0,84215.0,Yes
+Finance,37.0,4.7,,PhD,3.0,64874.0,No
+Finance,43.0,11.0,Male,Master's,1.0,84418.0,No
+HR,42.0,17.6,,PhD,3.0,94034.0,No
+Finance,27.0,6.4,Female,Master's,2.0,71117.0,No
+Sales,41.0,11.6,Male,Master's,4.0,86473.0,No
+Finance,41.0,12.0,Other,PhD,3.0,76303.0,No
+Finance,31.0,1.2,Female,PhD,5.0,48965.0,Yes
+Marketing,42.0,8.2,Other,Bachelor's,1.0,72766.0,No
+Sales,32.0,10.2,,PhD,5.0,70067.0,No
+Support,27.0,3.0,,,5.0,64344.0,No
+Finance,39.0,11.4,Female,Master's,4.0,79716.0,No
+Marketing,26.0,4.5,Female,Master's,,73088.0,No
+Sales,45.0,16.9,Male,Bachelor's,4.0,73657.0,Yes
+Marketing,40.0,9.6,Other,,3.0,78499.0,No
+Finance,47.0,10.4,,Bachelor's,2.0,74464.0,No
+Sales,43.0,19.6,Male,PhD,1.0,86908.0,Yes
+Marketing,34.0,8.7,Other,High School,3.0,94250.0,No
+Marketing,30.0,,Female,Master's,2.0,79460.0,No
+Engineering,37.0,12.9,Male,PhD,5.0,115559.0,No
+Marketing,34.0,8.9,,Bachelor's,4.0,75766.0,No
+Sales,28.0,2.1,Female,,2.0,63242.0,No
+HR,37.0,16.0,Female,,4.0,102096.0,No
+Support,43.0,17.5,,High School,1.0,92144.0,Yes
+Marketing,23.0,,,Bachelor's,2.0,62647.0,Yes
+Support,44.0,10.7,Other,Bachelor's,4.0,77112.0,No
+Support,33.0,6.3,,High School,5.0,71273.0,No
+Finance,46.0,8.1,,High School,2.0,69679.0,No
+Sales,35.0,12.3,Other,Bachelor's,1.0,67388.0,No
+Marketing,38.0,7.2,,,3.0,84046.0,No
+Finance,40.0,13.5,,High School,4.0,85097.0,No
+Engineering,31.0,1.1,Female,,3.0,76863.0,No
+Marketing,32.0,3.9,Male,Bachelor's,5.0,54484.0,No
+Marketing,38.0,6.2,Female,PhD,3.0,64034.0,No
+Engineering,,4.6,Other,Bachelor's,1.0,79833.0,No
+Sales,36.0,11.2,Male,PhD,4.0,66504.0,No
+Engineering,39.0,8.6,Male,Bachelor's,2.0,86222.0,Yes
+HR,36.0,11.6,Male,Master's,3.0,78045.0,No
+Sales,35.0,5.6,Female,PhD,2.0,67278.0,No
+Engineering,46.0,14.0,Other,Bachelor's,1.0,101807.0,No
+Sales,49.0,19.9,Male,PhD,3.0,98057.0,No
+Finance,41.0,16.2,Female,High School,5.0,94837.0,No
+Sales,36.0,,Male,Master's,4.0,73181.0,No
+HR,38.0,13.7,Other,PhD,2.0,86060.0,No
+Engineering,44.0,13.4,Other,Master's,3.0,97314.0,No
+HR,35.0,14.7,,,2.0,80614.0,No
+Support,34.0,9.4,Male,High School,2.0,70310.0,No
+Engineering,35.0,,Male,High School,3.0,53198.0,No
+Engineering,33.0,5.3,Male,Bachelor's,,85008.0,No
+Engineering,35.0,11.9,,Bachelor's,5.0,113903.0,No
+HR,51.0,16.4,Male,Bachelor's,,76375.0,No
+Sales,50.0,15.4,Male,,5.0,80671.0,Yes
+Marketing,28.0,5.2,Other,,2.0,61178.0,Yes
+Support,37.0,8.3,Other,Master's,4.0,77455.0,No
+Sales,37.0,9.7,,PhD,,70768.0,No
+HR,35.0,1.5,Female,Bachelor's,1.0,59900.0,No
+HR,39.0,7.7,Other,High School,4.0,67743.0,No
+Finance,29.0,2.2,,,5.0,64766.0,No
+Marketing,39.0,3.8,Male,Master's,1.0,58400.0,No
+Finance,30.0,7.5,Male,Master's,,64583.0,No
+Marketing,28.0,7.0,,PhD,4.0,82905.0,No
+HR,38.0,15.8,Male,High School,5.0,91233.0,No
+Sales,32.0,1.6,,High School,3.0,52173.0,No
+Finance,26.0,1.3,Other,PhD,,60729.0,No
+Sales,48.0,18.7,Female,PhD,1.0,74726.0,No
+Engineering,40.0,8.1,Male,Master's,3.0,99866.0,No
+Engineering,40.0,1.9,,PhD,3.0,82722.0,No
+Marketing,26.0,7.3,Other,Master's,5.0,96030.0,No
+Finance,30.0,6.6,Male,PhD,5.0,58769.0,Yes
+Support,28.0,5.6,Other,Bachelor's,2.0,67690.0,No
+Support,33.0,9.4,,,,79173.0,No
+HR,31.0,6.3,Other,PhD,2.0,73390.0,No
+HR,43.0,14.1,,PhD,1.0,98472.0,No
+Sales,35.0,7.6,Female,PhD,1.0,62088.0,No
+Marketing,38.0,9.7,Female,High School,5.0,74153.0,No
+Marketing,37.0,9.9,Female,,2.0,,No
+Marketing,28.0,2.3,Other,High School,3.0,81844.0,No
+Sales,39.0,9.5,,Bachelor's,3.0,66629.0,No
+Engineering,36.0,13.8,,Bachelor's,2.0,103152.0,Yes
+Marketing,,4.7,Other,,5.0,59706.0,No
+Engineering,35.0,,Other,PhD,2.0,84071.0,No
+Support,33.0,8.4,Male,Bachelor's,1.0,58842.0,No
+HR,,11.0,Other,PhD,1.0,83279.0,Yes
+Engineering,37.0,14.4,Other,Master's,5.0,111479.0,No
+Marketing,36.0,9.1,,Bachelor's,,70323.0,Yes
+HR,44.0,16.7,Other,Bachelor's,4.0,92694.0,No
+Finance,33.0,3.5,,,4.0,67384.0,No
+Finance,44.0,,Other,,5.0,88177.0,No
+Support,38.0,12.7,Female,,5.0,91171.0,No
+Support,32.0,5.8,Male,High School,1.0,67535.0,No
+Engineering,42.0,9.3,Other,High School,,115456.0,No
+Finance,47.0,17.1,Female,High School,2.0,84661.0,No
+Marketing,26.0,3.6,Female,Bachelor's,,60599.0,No
+Engineering,28.0,3.4,Male,Master's,,75583.0,No
+Engineering,44.0,14.9,Male,,1.0,136902.0,No
+Support,36.0,,Male,Master's,2.0,97612.0,No
+Support,48.0,17.6,Other,Master's,1.0,91846.0,Yes
+Marketing,35.0,9.7,,PhD,,82326.0,No
+Support,35.0,11.5,Other,Bachelor's,,82501.0,No
+Engineering,36.0,9.8,,Master's,3.0,87284.0,No
+Marketing,43.0,8.7,Other,PhD,3.0,78791.0,No
+Engineering,40.0,7.9,Male,Master's,3.0,87814.0,No
+Sales,24.0,1.7,Other,Master's,2.0,45750.0,No
+Engineering,33.0,4.6,,High School,4.0,86400.0,Yes
+Sales,37.0,1.6,Other,,5.0,65128.0,No
+Finance,39.0,17.5,,High School,5.0,91380.0,No
+HR,,2.4,Other,Master's,1.0,59958.0,Yes
+Sales,30.0,5.7,Male,High School,5.0,69643.0,No
+Support,30.0,1.5,Female,,3.0,46232.0,No
+Engineering,34.0,4.8,Other,PhD,,74583.0,No
+Sales,40.0,,,Master's,3.0,61318.0,No
+Engineering,49.0,14.1,,High School,2.0,125199.0,Yes
+Sales,,,Other,,4.0,85668.0,No
+Support,39.0,17.5,,PhD,1.0,104935.0,No
+Sales,42.0,16.5,Male,Master's,4.0,77092.0,Yes
+Sales,36.0,5.9,Male,,1.0,46840.0,No
+Marketing,36.0,8.7,Other,PhD,5.0,90572.0,No
+Sales,40.0,12.9,Other,PhD,5.0,71147.0,No
+Marketing,33.0,5.8,Female,High School,1.0,72548.0,No
+Support,43.0,10.1,Female,,2.0,72208.0,Yes
+Finance,49.0,17.2,Male,High School,,99820.0,No
+HR,31.0,,Male,,1.0,83476.0,No
+Marketing,39.0,7.6,Male,PhD,3.0,62261.0,No
+Engineering,24.0,5.6,Female,PhD,4.0,86983.0,No
+Engineering,,8.9,Male,Bachelor's,,119795.0,No
+Engineering,37.0,12.4,Male,High School,2.0,115830.0,Yes
+Engineering,36.0,14.1,Other,High School,,107521.0,No
+Engineering,27.0,5.2,,Master's,3.0,84375.0,No
+Finance,30.0,1.8,,Bachelor's,4.0,49601.0,No
+Engineering,38.0,14.7,Female,PhD,3.0,108783.0,No
+Finance,39.0,11.4,Male,PhD,3.0,86215.0,No
+Finance,22.0,1.4,Male,High School,5.0,64850.0,No
+Engineering,23.0,2.6,Other,High School,4.0,70916.0,Yes
+Marketing,31.0,5.3,,High School,1.0,85628.0,No
+Sales,28.0,,Female,PhD,,65956.0,No
+Support,39.0,14.5,Male,High School,1.0,90668.0,No
+Engineering,30.0,,Other,Master's,3.0,69916.0,No
+HR,44.0,16.0,Female,High School,3.0,97690.0,No
+Support,36.0,6.8,Other,Bachelor's,,64034.0,No
+Engineering,45.0,13.8,Male,Master's,3.0,113844.0,No
+Marketing,,3.7,,Master's,4.0,61443.0,No
+Engineering,32.0,3.8,Other,PhD,2.0,54944.0,No
+Marketing,31.0,6.2,Male,High School,2.0,71806.0,No
+HR,,7.3,Female,Bachelor's,5.0,80820.0,No
+Support,35.0,7.7,Male,High School,2.0,63449.0,No
+HR,38.0,8.4,Other,,1.0,65668.0,No
+Support,30.0,4.6,Female,High School,,60190.0,No
+Sales,37.0,12.5,Other,Master's,,75924.0,No
+Marketing,31.0,5.7,Male,Master's,2.0,62471.0,Yes
+Sales,36.0,8.4,,,3.0,67864.0,No
+Support,23.0,,,Bachelor's,2.0,63707.0,No
+Marketing,34.0,8.5,,PhD,1.0,80935.0,Yes
+Engineering,41.0,12.2,Other,Master's,1.0,100118.0,Yes
+HR,45.0,15.7,Male,Master's,3.0,96678.0,No
+HR,34.0,8.9,,Master's,,68439.0,No
+Support,24.0,2.6,Male,PhD,5.0,49249.0,Yes
+Marketing,31.0,5.8,Male,PhD,5.0,67719.0,No
+Support,46.0,15.8,Male,Master's,1.0,83632.0,No
+Support,28.0,2.1,Other,PhD,5.0,56343.0,No
+Support,35.0,5.5,Other,,1.0,65062.0,No
+Marketing,25.0,,Male,High School,4.0,63150.0,No
+Finance,33.0,3.7,Other,Master's,1.0,62793.0,No
+Finance,29.0,5.3,Male,Master's,3.0,68392.0,No
+Marketing,,,Male,High School,2.0,82756.0,No
+Engineering,38.0,14.6,,Master's,5.0,130036.0,No
+Support,37.0,,Other,,4.0,66200.0,No
+Marketing,40.0,6.3,,,3.0,90012.0,No
+HR,42.0,16.9,Other,,2.0,98562.0,No
+Engineering,39.0,14.4,Male,,1.0,110945.0,Yes
+Support,49.0,14.9,Male,High School,5.0,107275.0,No
+HR,32.0,11.9,Other,High School,,74038.0,No
+Engineering,37.0,6.5,Other,PhD,2.0,90936.0,Yes
+Support,30.0,1.2,Female,Bachelor's,,52357.0,Yes
+Support,34.0,9.6,Other,Master's,,78365.0,No
+Engineering,27.0,5.2,Female,High School,1.0,78094.0,No
+Marketing,25.0,1.0,Male,PhD,2.0,64886.0,Yes
+Marketing,28.0,2.3,Other,PhD,4.0,65649.0,No
+Marketing,34.0,2.8,Male,High School,,78416.0,No
+Support,42.0,15.3,Other,Master's,1.0,97806.0,No
+Sales,43.0,16.0,Other,,,81929.0,No
+Finance,40.0,14.0,Female,,5.0,89957.0,No
+Engineering,35.0,,Female,Master's,,90040.0,No
+Marketing,35.0,7.1,Male,High School,,94688.0,No
+HR,30.0,5.9,Male,PhD,3.0,68632.0,No
+Engineering,40.0,11.3,Female,PhD,4.0,100469.0,No
+Finance,37.0,16.2,Male,,5.0,94267.0,No
+Sales,47.0,19.9,Other,Master's,5.0,84135.0,No
+Sales,,2.4,Male,,,46994.0,No
+HR,40.0,15.1,,Master's,1.0,96068.0,No
+Support,29.0,1.3,,,2.0,56474.0,No
+Sales,42.0,17.2,,,1.0,86664.0,No
+Engineering,40.0,10.9,Male,High School,3.0,99276.0,No
+Support,47.0,15.8,Male,Bachelor's,,108751.0,No
+Engineering,42.0,14.5,Male,Master's,5.0,111438.0,No
+HR,49.0,,Male,PhD,5.0,87513.0,No
+Engineering,26.0,6.7,,Master's,3.0,74670.0,Yes
+Marketing,38.0,7.4,Male,PhD,3.0,79719.0,No
+HR,44.0,,Male,PhD,,90807.0,No
+Finance,34.0,5.2,Male,Master's,2.0,63230.0,No
+Support,22.0,1.9,Female,High School,,56884.0,No
+HR,,,Male,Bachelor's,2.0,72050.0,No
+Sales,38.0,8.3,Other,PhD,5.0,71900.0,No
+HR,47.0,17.3,,Bachelor's,5.0,95924.0,No
+Sales,37.0,7.6,Male,PhD,4.0,57271.0,No
+HR,37.0,,Male,High School,5.0,64191.0,No
+Marketing,37.0,6.3,Male,,3.0,81659.0,No
+Marketing,31.0,7.8,Other,Master's,,74861.0,No
+Marketing,34.0,5.8,Other,High School,4.0,77535.0,No
+Finance,27.0,4.4,Other,PhD,3.0,73030.0,No
+Marketing,31.0,5.6,Other,PhD,5.0,88444.0,No
+Engineering,39.0,13.3,Female,Bachelor's,2.0,99773.0,No
+Support,26.0,8.6,,,,77517.0,No
+Support,42.0,12.7,Other,Bachelor's,1.0,66470.0,No
+HR,40.0,11.0,Male,PhD,4.0,70981.0,No
+Sales,29.0,1.5,Other,Master's,,54361.0,No
+Sales,31.0,,Male,Bachelor's,4.0,56984.0,No
+Finance,35.0,8.9,Female,Master's,4.0,83457.0,No
+Support,39.0,12.9,,High School,5.0,81083.0,No
+Sales,38.0,17.1,,High School,1.0,99114.0,Yes
+Engineering,32.0,5.1,Male,PhD,,84907.0,No
+Engineering,38.0,7.2,Female,High School,5.0,80444.0,No
+Sales,43.0,16.0,Other,High School,,74950.0,No
+Engineering,43.0,7.8,,PhD,4.0,90543.0,No
+Marketing,30.0,7.6,Female,Bachelor's,3.0,85010.0,No
+Sales,39.0,17.2,,,3.0,74148.0,No
+Marketing,33.0,5.3,,High School,1.0,71920.0,Yes
+HR,29.0,10.8,,,2.0,73504.0,No
+Marketing,29.0,5.5,Male,High School,3.0,75803.0,No
+Marketing,34.0,5.1,Female,Master's,4.0,69446.0,No
